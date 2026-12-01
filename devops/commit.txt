@@ -1,0 +1,12 @@
+检查 Git 状态
+cd /d/ws_react/agent-chat
+git status --short
+
+保存第 1 天代码修改
+git add .
+git commit -m "Day 1: 完成静态聊天页"
+git tag react-day-1
+
+以后怎么查看旧版
+git show react-day-1:src/App.tsx
+git diff react-day-1 -- src/App.tsx
