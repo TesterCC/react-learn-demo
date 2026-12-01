@@ -10,3 +10,7 @@ git tag react-day-1
 以后怎么查看旧版
 git show react-day-1:src/App.tsx
 git diff react-day-1 -- src/App.tsx
+
+
+2. 强制推送到远程仓库 -- 一些场景需要，非必须
+git push --force-with-lease origin master

@@ -1,0 +1,16 @@
+git bash
+
+cd /d/ws_react/agent-chat
+npm run dev
+
+```shell
+> agent-chat@0.0.0 dev
+> vite
+
+
+  VITE v8.4.0  ready in 6306 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+```
